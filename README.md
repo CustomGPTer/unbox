@@ -10,7 +10,35 @@
 
 ## About Unbox
 
-Unbox saves the apps on your Android phone as files you can keep, share and reinstall: split apps as complete .apks bundles, every file checked after saving, batch extraction, a built-in installer, a watch list that keeps each new version, and powerful filters. No internet access, no adverts, no account.
+Unbox saves the apps on your phone as files you can keep, share and reinstall. Split apps are saved complete as .apks bundles, every file is checked after saving, and a watch list keeps each new version. It has no internet access.
+
+### Extracting
+
+- **Split apps saved complete:** Most Play apps come in pieces. Unbox saves every piece in one .apks bundle that reinstalls properly, or just the main file if you prefer.
+- **Batch extract:** Pick as many apps as you like, or every app in a filter, and watch each one finish with its own progress ring.
+- **Every file checked:** A SHA-256 fingerprint is taken while saving and checked again afterwards, so a damaged copy is never kept.
+- **Your file names:** Templates with the name, version, version code, package and date, with a live preview.
+
+### Finding apps
+
+- **Filters for almost anything:** Install source, split or single, last updated, first installed, target Android, size, disabled, hidden apps, debuggable and trackers.
+- **Saved filter sets:** Save any combination as a one-tap chip above your apps.
+- **Search everything:** By name, package name or permission.
+- **Three layouts:** Cards, a compact list or a grid of icons, sorted seven ways.
+
+### Keeping and restoring
+
+- **Backups in one place:** Every copy you save, grouped by app with every version, with share, check, install and delete.
+- **Watch list:** Add an app and every new version is saved for you, keeping the last few.
+- **Built-in installer:** Reinstalls .apk, .apks and .xapk files. Android always asks you to confirm.
+- **Widget and pull-down tile:** Extract the app you installed or updated last, in one tap from the home screen.
+
+### Knowing your apps
+
+- **Full app details:** Versions, dates, installer, split files and what each is for, processor support, permissions, signing certificate and components.
+- **Manifest viewer:** Any app's AndroidManifest.xml, coloured, searchable and copyable.
+- **Trackers inside apps:** 69 known advertising, analytics and crash-reporting libraries found in each app's code, offline.
+- **Insights and exports:** Charts of sources, Android versions and sizes, and the whole list as a spreadsheet or PDF.
 
 > **Please read before you download:** Sharing copies of apps you have no right to share can break copyright law. [What the law says](https://torusapps.com/law/#unbox).
 
