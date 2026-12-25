@@ -25,6 +25,7 @@ Unbox saves the apps on your phone as files you can keep, share and reinstall. S
 - **Saved filter sets:** Save any combination as a one-tap chip above your apps.
 - **Search everything:** By name, package name or permission.
 - **Three layouts:** Cards, a compact list or a grid of icons, sorted seven ways.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ### Keeping and restoring
 
