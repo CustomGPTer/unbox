@@ -1,6 +1,7 @@
-Unbox 1.0.1 ties the app into TorusApps.com.
+Unbox 1.0.2
 
-- More apps now opens torusapps.com in your browser; the list of apps inside Unbox is gone.
-- Settings, About: Check for updates, Website, Privacy policy and Email point to torusapps.com, with Developed by Jonathan Jackson. Unbox still has no internet permission.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Unbox follows your phone's language, or pick one in Settings > Language.
 
-Installs over the earlier version and keeps everything.
+Nothing else has changed. Install over your current Unbox to keep everything.
